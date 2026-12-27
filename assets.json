@@ -271,6 +271,96 @@
       ]
     },
     {
+      "id": "section-first-steps-en",
+      "path": "sekcje/en/ADF-Section-first-steps-EN.png",
+      "category": "section",
+      "title": "FIRST STEPS",
+      "language": "en",
+      "mod": "all",
+      "width": 1200,
+      "height": 116,
+      "transparent": true,
+      "tags": [
+        "first-steps",
+        "description"
+      ]
+    },
+    {
+      "id": "section-first-steps-pl",
+      "path": "sekcje/pl/ADF-Section-first-steps-PL.png",
+      "category": "section",
+      "title": "PIERWSZE KROKI",
+      "language": "pl",
+      "mod": "all",
+      "width": 1200,
+      "height": 116,
+      "transparent": true,
+      "tags": [
+        "first-steps",
+        "description"
+      ]
+    },
+    {
+      "id": "section-controls-en",
+      "path": "sekcje/en/ADF-Section-controls-EN.png",
+      "category": "section",
+      "title": "CONTROLS",
+      "language": "en",
+      "mod": "all",
+      "width": 1200,
+      "height": 116,
+      "transparent": true,
+      "tags": [
+        "controls",
+        "description"
+      ]
+    },
+    {
+      "id": "section-controls-pl",
+      "path": "sekcje/pl/ADF-Section-controls-PL.png",
+      "category": "section",
+      "title": "STEROWANIE",
+      "language": "pl",
+      "mod": "all",
+      "width": 1200,
+      "height": 116,
+      "transparent": true,
+      "tags": [
+        "controls",
+        "description"
+      ]
+    },
+    {
+      "id": "section-does-not-fit-en",
+      "path": "sekcje/en/ADF-Section-does-not-fit-EN.png",
+      "category": "section",
+      "title": "WHAT DOES NOT FIT",
+      "language": "en",
+      "mod": "all",
+      "width": 1200,
+      "height": 116,
+      "transparent": true,
+      "tags": [
+        "does-not-fit",
+        "description"
+      ]
+    },
+    {
+      "id": "section-does-not-fit-pl",
+      "path": "sekcje/pl/ADF-Section-does-not-fit-PL.png",
+      "category": "section",
+      "title": "CO SIĘ NIE ZMIEŚCI",
+      "language": "pl",
+      "mod": "all",
+      "width": 1200,
+      "height": 116,
+      "transparent": true,
+      "tags": [
+        "does-not-fit",
+        "description"
+      ]
+    },
+    {
       "id": "section-features-en",
       "path": "sekcje/en/ADF-Section-features-EN.png",
       "category": "section",

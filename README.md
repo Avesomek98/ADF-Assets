@@ -1,7 +1,7 @@
 # ADF Assets
 
 Publiczna biblioteka identyfikacji wizualnej Avesomek Development Framework.
-45 grafik: trzy bannery, logo, sześć ikon, dwadzieścia osiem nagłówków sekcji EN/PL i siedem stopek oraz podpisów.
+51 grafik: trzy bannery, logo, sześć ikon, trzydzieści cztery nagłówki sekcji EN/PL i siedem stopek oraz podpisów.
 
 ## Wdrożenie na GitHub Pages (jednorazowo)
 

@@ -22,6 +22,12 @@ Configured base URL: https://avesomek98.github.io/ADF-Assets/. Verify each URL b
 | INSTRUKCJA | pl | `https://avesomek98.github.io/ADF-Assets/sekcje/pl/ADF-Section-how-to-use-PL.png` |
 | SETTINGS | en | `https://avesomek98.github.io/ADF-Assets/sekcje/en/ADF-Section-settings-EN.png` |
 | USTAWIENIA | pl | `https://avesomek98.github.io/ADF-Assets/sekcje/pl/ADF-Section-settings-PL.png` |
+| FIRST STEPS | en | `https://avesomek98.github.io/ADF-Assets/sekcje/en/ADF-Section-first-steps-EN.png` |
+| PIERWSZE KROKI | pl | `https://avesomek98.github.io/ADF-Assets/sekcje/pl/ADF-Section-first-steps-PL.png` |
+| CONTROLS | en | `https://avesomek98.github.io/ADF-Assets/sekcje/en/ADF-Section-controls-EN.png` |
+| STEROWANIE | pl | `https://avesomek98.github.io/ADF-Assets/sekcje/pl/ADF-Section-controls-PL.png` |
+| WHAT DOES NOT FIT | en | `https://avesomek98.github.io/ADF-Assets/sekcje/en/ADF-Section-does-not-fit-EN.png` |
+| CO SIĘ NIE ZMIEŚCI | pl | `https://avesomek98.github.io/ADF-Assets/sekcje/pl/ADF-Section-does-not-fit-PL.png` |
 | FEATURES | en | `https://avesomek98.github.io/ADF-Assets/sekcje/en/ADF-Section-features-EN.png` |
 | FUNKCJE | pl | `https://avesomek98.github.io/ADF-Assets/sekcje/pl/ADF-Section-features-PL.png` |
 | REQUIREMENTS | en | `https://avesomek98.github.io/ADF-Assets/sekcje/en/ADF-Section-requirements-EN.png` |
