@@ -1,0 +1,577 @@
+{
+  "schema_version": 1,
+  "brand": "ADF — Avesomek Development Framework",
+  "base_url": "https://avesomek98.github.io/ADF-Assets/",
+  "url_rule": "Join the real published HTTPS base URL ending in / with asset.path. Never invent or publish unverified URLs.",
+  "assets": [
+    {
+      "id": "adf-banner",
+      "path": "naglowki/ADF-AVESOMEK98-Banner.png",
+      "category": "banner",
+      "title": "ADF · AVESOMEK98",
+      "language": "both",
+      "mod": "all",
+      "width": 2172,
+      "height": 724,
+      "transparent": false,
+      "tags": [
+        "profile",
+        "header",
+        "branding"
+      ]
+    },
+    {
+      "id": "adf-banner-alpha",
+      "path": "naglowki/ADF-Banner-Transparent.png",
+      "category": "banner",
+      "title": "ADF · transparent banner",
+      "language": "both",
+      "mod": "all",
+      "width": 2172,
+      "height": 724,
+      "transparent": true,
+      "tags": [
+        "profile",
+        "header",
+        "overlay"
+      ]
+    },
+    {
+      "id": "adf-header",
+      "path": "naglowki/ADF-Header.png",
+      "category": "banner",
+      "title": "ADF original header",
+      "language": "both",
+      "mod": "all",
+      "width": 2172,
+      "height": 724,
+      "transparent": false,
+      "tags": []
+    },
+    {
+      "id": "adf-logo",
+      "path": "logo/ADF-Logo.png",
+      "category": "logo",
+      "title": "ADF original logo",
+      "language": "both",
+      "mod": "all",
+      "width": 1254,
+      "height": 1254,
+      "transparent": false,
+      "tags": []
+    },
+    {
+      "id": "adf-icon-128x128",
+      "path": "ikony/ADF-Icon-128x128.png",
+      "category": "icon",
+      "title": "ADF-Icon-128x128",
+      "language": "both",
+      "mod": "all",
+      "width": 128,
+      "height": 128,
+      "transparent": false,
+      "tags": [
+        "avatar",
+        "modloader"
+      ]
+    },
+    {
+      "id": "adf-icon-256x256",
+      "path": "ikony/ADF-Icon-256x256.png",
+      "category": "icon",
+      "title": "ADF-Icon-256x256",
+      "language": "both",
+      "mod": "all",
+      "width": 256,
+      "height": 256,
+      "transparent": false,
+      "tags": [
+        "avatar",
+        "modloader"
+      ]
+    },
+    {
+      "id": "adf-icon-32x32",
+      "path": "ikony/ADF-Icon-32x32.png",
+      "category": "icon",
+      "title": "ADF-Icon-32x32",
+      "language": "both",
+      "mod": "all",
+      "width": 32,
+      "height": 32,
+      "transparent": false,
+      "tags": [
+        "avatar",
+        "modloader"
+      ]
+    },
+    {
+      "id": "adf-icon-512x512",
+      "path": "ikony/ADF-Icon-512x512.png",
+      "category": "icon",
+      "title": "ADF-Icon-512x512",
+      "language": "both",
+      "mod": "all",
+      "width": 512,
+      "height": 512,
+      "transparent": false,
+      "tags": [
+        "avatar",
+        "modloader"
+      ]
+    },
+    {
+      "id": "adf-icon-64x64",
+      "path": "ikony/ADF-Icon-64x64.png",
+      "category": "icon",
+      "title": "ADF-Icon-64x64",
+      "language": "both",
+      "mod": "all",
+      "width": 64,
+      "height": 64,
+      "transparent": false,
+      "tags": [
+        "avatar",
+        "modloader"
+      ]
+    },
+    {
+      "id": "adf-icon-master",
+      "path": "ikony/ADF-Icon-Master.png",
+      "category": "icon",
+      "title": "ADF-Icon-Master",
+      "language": "both",
+      "mod": "all",
+      "width": 1254,
+      "height": 1254,
+      "transparent": false,
+      "tags": [
+        "avatar",
+        "modloader"
+      ]
+    },
+    {
+      "id": "section-features-en",
+      "path": "sekcje/en/ADF-Section-features-EN.png",
+      "category": "section",
+      "title": "FEATURES",
+      "language": "en",
+      "mod": "all",
+      "width": 1200,
+      "height": 116,
+      "transparent": true,
+      "tags": [
+        "features",
+        "description"
+      ]
+    },
+    {
+      "id": "section-features-pl",
+      "path": "sekcje/pl/ADF-Section-features-PL.png",
+      "category": "section",
+      "title": "FUNKCJE",
+      "language": "pl",
+      "mod": "all",
+      "width": 1200,
+      "height": 116,
+      "transparent": true,
+      "tags": [
+        "features",
+        "description"
+      ]
+    },
+    {
+      "id": "section-requirements-en",
+      "path": "sekcje/en/ADF-Section-requirements-EN.png",
+      "category": "section",
+      "title": "REQUIREMENTS",
+      "language": "en",
+      "mod": "all",
+      "width": 1200,
+      "height": 116,
+      "transparent": true,
+      "tags": [
+        "requirements",
+        "description"
+      ]
+    },
+    {
+      "id": "section-requirements-pl",
+      "path": "sekcje/pl/ADF-Section-requirements-PL.png",
+      "category": "section",
+      "title": "WYMAGANIA",
+      "language": "pl",
+      "mod": "all",
+      "width": 1200,
+      "height": 116,
+      "transparent": true,
+      "tags": [
+        "requirements",
+        "description"
+      ]
+    },
+    {
+      "id": "section-installation-en",
+      "path": "sekcje/en/ADF-Section-installation-EN.png",
+      "category": "section",
+      "title": "INSTALLATION",
+      "language": "en",
+      "mod": "all",
+      "width": 1200,
+      "height": 116,
+      "transparent": true,
+      "tags": [
+        "installation",
+        "description"
+      ]
+    },
+    {
+      "id": "section-installation-pl",
+      "path": "sekcje/pl/ADF-Section-installation-PL.png",
+      "category": "section",
+      "title": "INSTALACJA",
+      "language": "pl",
+      "mod": "all",
+      "width": 1200,
+      "height": 116,
+      "transparent": true,
+      "tags": [
+        "installation",
+        "description"
+      ]
+    },
+    {
+      "id": "section-configuration-en",
+      "path": "sekcje/en/ADF-Section-configuration-EN.png",
+      "category": "section",
+      "title": "CONFIGURATION",
+      "language": "en",
+      "mod": "all",
+      "width": 1200,
+      "height": 116,
+      "transparent": true,
+      "tags": [
+        "configuration",
+        "description"
+      ]
+    },
+    {
+      "id": "section-configuration-pl",
+      "path": "sekcje/pl/ADF-Section-configuration-PL.png",
+      "category": "section",
+      "title": "KONFIGURACJA",
+      "language": "pl",
+      "mod": "all",
+      "width": 1200,
+      "height": 116,
+      "transparent": true,
+      "tags": [
+        "configuration",
+        "description"
+      ]
+    },
+    {
+      "id": "section-compatibility-en",
+      "path": "sekcje/en/ADF-Section-compatibility-EN.png",
+      "category": "section",
+      "title": "COMPATIBILITY",
+      "language": "en",
+      "mod": "all",
+      "width": 1200,
+      "height": 116,
+      "transparent": true,
+      "tags": [
+        "compatibility",
+        "description"
+      ]
+    },
+    {
+      "id": "section-compatibility-pl",
+      "path": "sekcje/pl/ADF-Section-compatibility-PL.png",
+      "category": "section",
+      "title": "KOMPATYBILNOŚĆ",
+      "language": "pl",
+      "mod": "all",
+      "width": 1200,
+      "height": 116,
+      "transparent": true,
+      "tags": [
+        "compatibility",
+        "description"
+      ]
+    },
+    {
+      "id": "section-known-issues-en",
+      "path": "sekcje/en/ADF-Section-known-issues-EN.png",
+      "category": "section",
+      "title": "KNOWN ISSUES",
+      "language": "en",
+      "mod": "all",
+      "width": 1200,
+      "height": 116,
+      "transparent": true,
+      "tags": [
+        "known-issues",
+        "description"
+      ]
+    },
+    {
+      "id": "section-known-issues-pl",
+      "path": "sekcje/pl/ADF-Section-known-issues-PL.png",
+      "category": "section",
+      "title": "ZNANE PROBLEMY",
+      "language": "pl",
+      "mod": "all",
+      "width": 1200,
+      "height": 116,
+      "transparent": true,
+      "tags": [
+        "known-issues",
+        "description"
+      ]
+    },
+    {
+      "id": "section-changelog-en",
+      "path": "sekcje/en/ADF-Section-changelog-EN.png",
+      "category": "section",
+      "title": "CHANGELOG",
+      "language": "en",
+      "mod": "all",
+      "width": 1200,
+      "height": 116,
+      "transparent": true,
+      "tags": [
+        "changelog",
+        "description"
+      ]
+    },
+    {
+      "id": "section-changelog-pl",
+      "path": "sekcje/pl/ADF-Section-changelog-PL.png",
+      "category": "section",
+      "title": "LISTA ZMIAN",
+      "language": "pl",
+      "mod": "all",
+      "width": 1200,
+      "height": 116,
+      "transparent": true,
+      "tags": [
+        "changelog",
+        "description"
+      ]
+    },
+    {
+      "id": "section-faq-en",
+      "path": "sekcje/en/ADF-Section-faq-EN.png",
+      "category": "section",
+      "title": "FAQ",
+      "language": "en",
+      "mod": "all",
+      "width": 1200,
+      "height": 116,
+      "transparent": true,
+      "tags": [
+        "faq",
+        "description"
+      ]
+    },
+    {
+      "id": "section-faq-pl",
+      "path": "sekcje/pl/ADF-Section-faq-PL.png",
+      "category": "section",
+      "title": "FAQ",
+      "language": "pl",
+      "mod": "all",
+      "width": 1200,
+      "height": 116,
+      "transparent": true,
+      "tags": [
+        "faq",
+        "description"
+      ]
+    },
+    {
+      "id": "section-credits-en",
+      "path": "sekcje/en/ADF-Section-credits-EN.png",
+      "category": "section",
+      "title": "CREDITS",
+      "language": "en",
+      "mod": "all",
+      "width": 1200,
+      "height": 116,
+      "transparent": true,
+      "tags": [
+        "credits",
+        "description"
+      ]
+    },
+    {
+      "id": "section-credits-pl",
+      "path": "sekcje/pl/ADF-Section-credits-PL.png",
+      "category": "section",
+      "title": "AUTORZY I PODZIĘKOWANIA",
+      "language": "pl",
+      "mod": "all",
+      "width": 1200,
+      "height": 116,
+      "transparent": true,
+      "tags": [
+        "credits",
+        "description"
+      ]
+    },
+    {
+      "id": "section-support-en",
+      "path": "sekcje/en/ADF-Section-support-EN.png",
+      "category": "section",
+      "title": "SUPPORT",
+      "language": "en",
+      "mod": "all",
+      "width": 1200,
+      "height": 116,
+      "transparent": true,
+      "tags": [
+        "support",
+        "description"
+      ]
+    },
+    {
+      "id": "section-support-pl",
+      "path": "sekcje/pl/ADF-Section-support-PL.png",
+      "category": "section",
+      "title": "WSPARCIE",
+      "language": "pl",
+      "mod": "all",
+      "width": 1200,
+      "height": 116,
+      "transparent": true,
+      "tags": [
+        "support",
+        "description"
+      ]
+    },
+    {
+      "id": "footer-universal",
+      "path": "stopki/ADF-Footer-Universal.png",
+      "category": "footer",
+      "title": "ADF · universal footer",
+      "language": "both",
+      "mod": "all",
+      "width": 1200,
+      "height": 148,
+      "transparent": true,
+      "tags": [
+        "footer",
+        "credits"
+      ]
+    },
+    {
+      "id": "signature-graphite",
+      "path": "stopki/ADF-Signature-Graphite.png",
+      "category": "footer",
+      "title": "Developed with ADF · graphite",
+      "language": "both",
+      "mod": "all",
+      "width": 2172,
+      "height": 724,
+      "transparent": false,
+      "tags": [
+        "signature",
+        "banner"
+      ]
+    },
+    {
+      "id": "footer-nexus",
+      "path": "stopki/ADF-Nexus-stopka.png",
+      "category": "footer",
+      "title": "Developed with ADF · for dark pages",
+      "language": "both",
+      "mod": "all",
+      "width": 2172,
+      "height": 300,
+      "transparent": true,
+      "tags": [
+        "signature",
+        "footer"
+      ]
+    },
+    {
+      "id": "signature-white",
+      "path": "stopki/ADF-Signature-Transparent-WhiteText.png",
+      "category": "footer",
+      "title": "Developed with ADF · white text, dark pages",
+      "language": "both",
+      "mod": "all",
+      "width": 2172,
+      "height": 724,
+      "transparent": true,
+      "tags": [
+        "signature"
+      ]
+    },
+    {
+      "id": "signature-dark",
+      "path": "stopki/ADF-Signature-Transparent-DarkText.png",
+      "category": "footer",
+      "title": "Developed with ADF · dark text, light pages",
+      "language": "both",
+      "mod": "all",
+      "width": 2172,
+      "height": 724,
+      "transparent": true,
+      "tags": [
+        "signature"
+      ]
+    },
+    {
+      "id": "signature-white-small",
+      "path": "stopki/ADF-Signature-WhiteText-600x59.png",
+      "category": "footer",
+      "title": "Developed with ADF · small, dark pages",
+      "language": "both",
+      "mod": "all",
+      "width": 600,
+      "height": 59,
+      "transparent": true,
+      "tags": [
+        "signature",
+        "small"
+      ]
+    },
+    {
+      "id": "signature-dark-small",
+      "path": "stopki/ADF-Signature-DarkText-600x59.png",
+      "category": "footer",
+      "title": "Developed with ADF · small, light pages",
+      "language": "both",
+      "mod": "all",
+      "width": 600,
+      "height": 59,
+      "transparent": true,
+      "tags": [
+        "signature",
+        "small"
+      ]
+    }
+  ],
+  "pending_imports": [],
+  "existing_external_assets": [
+    {
+      "id": "nexus-description-banner",
+      "url": "https://staticdelivery.nexusmods.com/mods/8597/images/3886/3886-1798242660-1780298504.png",
+      "path": "stopki/ADF-Signature-Graphite.png",
+      "status": "in_use",
+      "note": "Top banner in the current Nexus descriptions."
+    },
+    {
+      "id": "nexus-description-footer",
+      "url": "https://staticdelivery.nexusmods.com/mods/8597/images/3876/3876-1798251819-1854020951.png",
+      "path": "stopki/ADF-Nexus-stopka.png",
+      "status": "in_use",
+      "note": "Footer in the current Nexus descriptions."
+    }
+  ],
+  "notes": [
+    "Developer-only icons are excluded."
+  ]
+}

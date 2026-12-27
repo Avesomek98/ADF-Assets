@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ADF Assets — biblioteka grafik</title>
+<link rel="icon" href="ikony/ADF-Icon-32x32.png">
+<style>
+:root{color-scheme:dark;--bg:#111214;--panel:#1b1d20;--line:#33363a;--fg:#f6f2ec;--muted:#a9aaaf;--orange:#ff8515}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,sans-serif}
+header{border-bottom:1px solid var(--line);background:#151619}header .inner{display:flex;align-items:center;gap:14px;padding-block:17px}
+.inner{max-width:1280px;margin:auto;padding-inline:24px}.brand{width:60px;height:60px;object-fit:contain;border-radius:8px}.brand-text{font-weight:750;font-size:19px;letter-spacing:.03em}.sub{color:var(--muted);font-size:13px}
+nav{margin-left:auto;display:flex;gap:14px;flex-wrap:wrap}a{color:var(--orange);text-decoration:none}a:hover{text-decoration:underline}
+.hero{margin-top:24px;display:grid;grid-template-columns:1.3fr 1fr;gap:26px;align-items:center}.hero img{width:100%;border-radius:8px;display:block}.hero h1{font-size:clamp(25px,3vw,40px);line-height:1.15;margin:0 0 12px}.hero p{color:var(--muted);margin:0}
+.toolbar{margin:26px 0 14px;display:grid;grid-template-columns:2fr 1fr 1fr;gap:10px}input,select,button{font:inherit;border:1px solid var(--line);border-radius:7px;background:#1a1b1e;color:var(--fg);padding:10px 12px}
+input:focus,select:focus,button:focus-visible{outline:2px solid var(--orange);outline-offset:2px}button{cursor:pointer}button:disabled{opacity:.38;cursor:not-allowed}button:hover:not(:disabled){border-color:var(--orange)}
+.settings{display:flex;gap:10px;align-items:center;flex-wrap:wrap;color:var(--muted);padding:12px 0 20px;border-bottom:1px solid var(--line)}.settings input{flex:1;min-width:180px}.small{font-size:13px;color:var(--muted)}
+.result{margin:18px 0;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:15px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;min-width:0}.preview{height:154px;background:#131416;display:grid;place-items:center;overflow:hidden;padding:15px}.preview.alpha{background-color:#242629;background-image:linear-gradient(45deg,#303236 25%,transparent 25%,transparent 75%,#303236 75%),linear-gradient(45deg,#303236 25%,transparent 25%,transparent 75%,#303236 75%);background-size:22px 22px;background-position:0 0,11px 11px}.preview img{max-width:100%;max-height:124px;object-fit:contain}.preview img.icon{max-width:116px;max-height:116px;image-rendering:auto}
+.info{padding:14px;display:grid;gap:7px}.name{font-weight:700;overflow-wrap:anywhere}.meta{color:var(--muted);font-size:12px}.path{font:11px/1.5 ui-monospace,monospace;color:#c6c6c8;overflow-wrap:anywhere}.actions{display:flex;gap:6px;flex-wrap:wrap}.actions button{font-size:12px;padding:7px 9px}.actions .primary{color:#181411;background:var(--orange);border-color:var(--orange);font-weight:700}
+.notice{color:var(--muted);margin:24px 0;padding:16px;background:var(--panel);border:1px solid var(--line);border-radius:8px}.notice strong{color:var(--fg)}footer{margin-top:32px;border-top:1px solid var(--line);padding:20px 0 32px;color:var(--muted);font-size:13px}
+#toast{position:fixed;bottom:20px;right:20px;max-width:calc(100vw - 40px);border:1px solid var(--orange);background:#222;padding:12px;border-radius:8px;z-index:5;display:none}
+@media(max-width:700px){.hero{grid-template-columns:1fr}.toolbar{grid-template-columns:1fr 1fr}.toolbar input{grid-column:span 2}.inner{padding-inline:15px}.grid{grid-template-columns:1fr}.preview{height:132px}nav{gap:9px}}
+</style>
+</head>
+<body>
+<header><div class="inner"><img class="brand" src="ikony/ADF-Icon-128x128.png" alt="ADF"><div><div class="brand-text">ADF ASSETS</div><div class="sub">Avesomek Development Framework</div></div><nav><a href="assets.json">JSON</a><a href="MEDIA.md">MEDIA</a><a href="CLAUDE.md">Claude</a></nav></div></header>
+<main class="inner">
+<section class="hero"><img src="naglowki/ADF-AVESOMEK98-Banner.png" alt="ADF – AVESOMEK98"><div><h1>Biblioteka grafik</h1><p>Wybierz grafikę i skopiuj jej bezpośredni adres lub gotowy znacznik do opisu moda.</p></div></section>
+<div class="toolbar"><input id="query" type="search" aria-label="Szukaj grafik" placeholder="Szukaj po nazwie lub zastosowaniu…"><select id="category" aria-label="Kategoria"><option value="">Wszystkie kategorie</option><option value="banner">Banery</option><option value="section">Nagłówki sekcji</option><option value="icon">Ikony</option><option value="logo">Logo</option><option value="footer">Stopki</option></select><select id="language" aria-label="Język"><option value="">Wszystkie języki</option><option value="en">English</option><option value="pl">Polski</option><option value="both">Uniwersalne</option></select></div>
+<div class="settings"><label for="base">Publiczny URL:</label><input id="base" type="url" placeholder="https://login.github.io/ADF-Assets/" aria-label="Publiczny URL repozytorium"><button id="apply">Ustaw</button><span class="small" id="base-status"></span></div>
+<div class="result" id="count" aria-live="polite">Ładowanie katalogu…</div><section class="grid" id="grid" aria-label="Grafiki"></section><div id="pending" class="notice" hidden></div>
+</main>
+<footer><div class="inner">ADF — AVESOMEK98 · Publiczna biblioteka materiałów brandingowych</div></footer><div id="toast" role="status"></div>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+let data,base="",timer;
+const labels={banner:"Banner",section:"Nagłówek sekcji",icon:"Ikona",logo:"Logo",footer:"Stopka"};
+function normalizeBase(v){try{let u=new URL(v);if(u.protocol!=="https:"||u.search||u.hash||u.username||u.password||["localhost","127.0.0.1"].includes(u.hostname))return "";if(!u.pathname.endsWith("/"))u.pathname+="/";return u.href}catch{return ""}}
+function toast(message){$("toast").textContent=message;$("toast").style.display="block";clearTimeout(timer);timer=setTimeout(()=>$("toast").style.display="none",3200)}
+async function copy(s){try{await navigator.clipboard.writeText(s);toast("Skopiowano")}catch{const t=document.createElement("textarea");t.value=s;t.style.position="fixed";t.style.opacity="0";document.body.append(t);t.select();const ok=document.execCommand("copy");t.remove();toast(ok?"Skopiowano":"Kopiowanie zablokowane przez przeglądarkę.")}}
+function element(tag,cls,content){const e=document.createElement(tag);if(cls)e.className=cls;if(content!==undefined)e.textContent=content;return e}
+function updateBase(){base=normalizeBase($("base").value.trim());$("base-status").textContent=base?"Adres ustawiony — sprawdź obraz po publikacji.":"Kopiowanie publicznych linków dostępne po ustawieniu URL HTTPS.";render()}
+function render(){
+if(!data)return;
+const q=$("query").value.trim().toLowerCase(),category=$("category").value,lang=$("language").value;
+const filtered=data.assets.filter(a=>(!category||a.category===category)&&(!lang||a.language===lang||(lang!=="both"&&a.language==="both"))&&(!q||[a.title,a.path,a.mod,...a.tags].join(" ").toLowerCase().includes(q)));
+$("count").textContent=filtered.length+" / "+data.assets.length+" grafik";$("grid").replaceChildren();
+for(const a of filtered){
+ const card=element("article","card"),preview=element("div","preview"+(a.transparent?" alpha":"")),img=element("img",a.category==="icon"?"icon":"");
+ img.src=a.path;img.alt=a.title;img.loading="lazy";preview.append(img);card.append(preview);
+ const info=element("div","info"),filename=element("div","path",a.path),actions=element("div","actions");
+ info.append(element("div","name",a.title),element("div","meta",labels[a.category]+" · "+a.language.toUpperCase()+" · "+a.width+" × "+a.height+" px"),filename);
+ const url=base?new URL(a.path,base).href:"";
+ for(const [label,format,primary] of [["Kopiuj URL",u=>u,true],["Markdown",u=>"!["+a.title+"]("+u+")",false],["BBCode",u=>"[img]"+u+"[/img]",false]]){
+   const b=element("button",primary?"primary":"",label);b.type="button";b.disabled=!url;b.onclick=()=>copy(format(url));actions.append(b);
+ }
+ const open=element("a","small","Otwórz PNG");open.href=a.path;open.target="_blank";open.rel="noopener";info.append(actions,open);card.append(info);$("grid").append(card);
+}
+if(!filtered.length)$("grid").append(element("p","small","Brak grafik pasujących do filtrów."));
+}
+for(const id of ["query","category","language"])$(id).addEventListener(id==="query"?"input":"change",render);
+$("apply").onclick=updateBase;$("base").addEventListener("keydown",e=>{if(e.key==="Enter")updateBase()});
+(async()=>{try{const r=await fetch("assets.json");if(!r.ok)throw Error(r.status);data=await r.json();$("base").value=normalizeBase(data.base_url)||(/^https:\/\//.test(location.href)?new URL(".",location.href).href:"");updateBase();
+if(data.pending_imports.length){$("pending").hidden=false;$("pending").append(element("strong",null,"Brakujące oryginały"),element("p",null,data.pending_imports.map(x=>x.path).join(" · ")+". Dodaj je z Data/Branding i uruchom build_catalog.py."))}
+}catch(e){$("count").textContent="Nie można wczytać assets.json. Uruchom lokalny serwer: python -m http.server 8000, lub otwórz stronę po publikacji GitHub Pages."}})();
+</script>
+</body></html>
