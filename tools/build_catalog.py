@@ -4,6 +4,10 @@ from pathlib import Path
 import json, struct
 ROOT=Path(__file__).resolve().parents[1]
 sections={
+"about":("ABOUT","O MODZIE"),
+"recommended":("RECOMMENDED","POLECANE"),
+"how-to-use":("HOW TO USE IT","INSTRUKCJA"),
+"settings":("SETTINGS","USTAWIENIA"),
 "features":("FEATURES","FUNKCJE"),
 "requirements":("REQUIREMENTS","WYMAGANIA"),
 "installation":("INSTALLATION","INSTALACJA"),

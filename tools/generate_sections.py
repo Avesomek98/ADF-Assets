@@ -4,6 +4,10 @@ from pathlib import Path
 import subprocess, tempfile, html
 ROOT=Path(__file__).resolve().parents[1]
 SECTIONS={
+"about":("ABOUT","O MODZIE"),
+"recommended":("RECOMMENDED","POLECANE"),
+"how-to-use":("HOW TO USE IT","INSTRUKCJA"),
+"settings":("SETTINGS","USTAWIENIA"),
 "features":("FEATURES","FUNKCJE"),
 "requirements":("REQUIREMENTS","WYMAGANIA"),
 "installation":("INSTALLATION","INSTALACJA"),

@@ -14,6 +14,14 @@ Configured base URL: https://avesomek98.github.io/ADF-Assets/. Verify each URL b
 | ADF-Icon-512x512 | both | `https://avesomek98.github.io/ADF-Assets/ikony/ADF-Icon-512x512.png` |
 | ADF-Icon-64x64 | both | `https://avesomek98.github.io/ADF-Assets/ikony/ADF-Icon-64x64.png` |
 | ADF-Icon-Master | both | `https://avesomek98.github.io/ADF-Assets/ikony/ADF-Icon-Master.png` |
+| ABOUT | en | `https://avesomek98.github.io/ADF-Assets/sekcje/en/ADF-Section-about-EN.png` |
+| O MODZIE | pl | `https://avesomek98.github.io/ADF-Assets/sekcje/pl/ADF-Section-about-PL.png` |
+| RECOMMENDED | en | `https://avesomek98.github.io/ADF-Assets/sekcje/en/ADF-Section-recommended-EN.png` |
+| POLECANE | pl | `https://avesomek98.github.io/ADF-Assets/sekcje/pl/ADF-Section-recommended-PL.png` |
+| HOW TO USE IT | en | `https://avesomek98.github.io/ADF-Assets/sekcje/en/ADF-Section-how-to-use-EN.png` |
+| INSTRUKCJA | pl | `https://avesomek98.github.io/ADF-Assets/sekcje/pl/ADF-Section-how-to-use-PL.png` |
+| SETTINGS | en | `https://avesomek98.github.io/ADF-Assets/sekcje/en/ADF-Section-settings-EN.png` |
+| USTAWIENIA | pl | `https://avesomek98.github.io/ADF-Assets/sekcje/pl/ADF-Section-settings-PL.png` |
 | FEATURES | en | `https://avesomek98.github.io/ADF-Assets/sekcje/en/ADF-Section-features-EN.png` |
 | FUNKCJE | pl | `https://avesomek98.github.io/ADF-Assets/sekcje/pl/ADF-Section-features-PL.png` |
 | REQUIREMENTS | en | `https://avesomek98.github.io/ADF-Assets/sekcje/en/ADF-Section-requirements-EN.png` |

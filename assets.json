@@ -151,6 +151,126 @@
       ]
     },
     {
+      "id": "section-about-en",
+      "path": "sekcje/en/ADF-Section-about-EN.png",
+      "category": "section",
+      "title": "ABOUT",
+      "language": "en",
+      "mod": "all",
+      "width": 1200,
+      "height": 116,
+      "transparent": true,
+      "tags": [
+        "about",
+        "description"
+      ]
+    },
+    {
+      "id": "section-about-pl",
+      "path": "sekcje/pl/ADF-Section-about-PL.png",
+      "category": "section",
+      "title": "O MODZIE",
+      "language": "pl",
+      "mod": "all",
+      "width": 1200,
+      "height": 116,
+      "transparent": true,
+      "tags": [
+        "about",
+        "description"
+      ]
+    },
+    {
+      "id": "section-recommended-en",
+      "path": "sekcje/en/ADF-Section-recommended-EN.png",
+      "category": "section",
+      "title": "RECOMMENDED",
+      "language": "en",
+      "mod": "all",
+      "width": 1200,
+      "height": 116,
+      "transparent": true,
+      "tags": [
+        "recommended",
+        "description"
+      ]
+    },
+    {
+      "id": "section-recommended-pl",
+      "path": "sekcje/pl/ADF-Section-recommended-PL.png",
+      "category": "section",
+      "title": "POLECANE",
+      "language": "pl",
+      "mod": "all",
+      "width": 1200,
+      "height": 116,
+      "transparent": true,
+      "tags": [
+        "recommended",
+        "description"
+      ]
+    },
+    {
+      "id": "section-how-to-use-en",
+      "path": "sekcje/en/ADF-Section-how-to-use-EN.png",
+      "category": "section",
+      "title": "HOW TO USE IT",
+      "language": "en",
+      "mod": "all",
+      "width": 1200,
+      "height": 116,
+      "transparent": true,
+      "tags": [
+        "how-to-use",
+        "description"
+      ]
+    },
+    {
+      "id": "section-how-to-use-pl",
+      "path": "sekcje/pl/ADF-Section-how-to-use-PL.png",
+      "category": "section",
+      "title": "INSTRUKCJA",
+      "language": "pl",
+      "mod": "all",
+      "width": 1200,
+      "height": 116,
+      "transparent": true,
+      "tags": [
+        "how-to-use",
+        "description"
+      ]
+    },
+    {
+      "id": "section-settings-en",
+      "path": "sekcje/en/ADF-Section-settings-EN.png",
+      "category": "section",
+      "title": "SETTINGS",
+      "language": "en",
+      "mod": "all",
+      "width": 1200,
+      "height": 116,
+      "transparent": true,
+      "tags": [
+        "settings",
+        "description"
+      ]
+    },
+    {
+      "id": "section-settings-pl",
+      "path": "sekcje/pl/ADF-Section-settings-PL.png",
+      "category": "section",
+      "title": "USTAWIENIA",
+      "language": "pl",
+      "mod": "all",
+      "width": 1200,
+      "height": 116,
+      "transparent": true,
+      "tags": [
+        "settings",
+        "description"
+      ]
+    },
+    {
       "id": "section-features-en",
       "path": "sekcje/en/ADF-Section-features-EN.png",
       "category": "section",
